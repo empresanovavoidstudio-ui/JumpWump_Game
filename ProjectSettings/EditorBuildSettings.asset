@@ -5,7 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Prototype/Scenes/Menu.unity
     guid: 143f02e1de01df44896e98bd916de58c
   - enabled: 1
@@ -33,7 +33,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Level 3.unity
     guid: 23860d920213c6c42aef35c5a7f92797
   - enabled: 1
-    path: Assets/Scenes/CenaOpcoes.unity
+    path: Assets/Scenes/CenaCreditos.unity
     guid: 0eea3f36b21d9da45a5c60772b9b7fe0
   - enabled: 1
     path: Assets/Scenes/SelecaoFases.unity

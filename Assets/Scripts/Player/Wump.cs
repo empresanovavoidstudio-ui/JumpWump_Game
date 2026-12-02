@@ -134,7 +134,13 @@ public class Wump : MonoBehaviour
             !isDashing &&
             !isWumping;
 
-        animator.SetBool("isWalking", andando);
+        bool pulando =
+            !isGrounded &&
+            !isWumping &&
+            !isDashing;
+
+            animator.SetBool("isWalking", andando);
+            animator.SetBool("isJumping", pulando);
     }
 
     private void VerificarChao()
